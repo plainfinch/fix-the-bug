@@ -1,0 +1,13 @@
+{
+  "name": "fix-the-bug",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "solutions": "node check-solutions.js"
+  }
+}
